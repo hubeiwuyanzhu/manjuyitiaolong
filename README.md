@@ -40,7 +40,7 @@
 0. [软件使用教程](https://my.feishu.cn/wiki/ChXpweoU0i44eIk2AbFcb34lnOh?from=from_copylink)
 1. 申请实例 → 选镜像 → 开机；
 2. 等 1~3 分钟（首次启动要预热模型）；
-3. 打开实例的 **80 端口**地址，形如 `https://xxxx-80.container.x-gpu.com`。
+3. 打开实例地址，形如 `https://xxxx-80.container.x-gpu.com`。
 
 > 每次重建实例，地址都会变；换了实例要重新拿地址。
 
