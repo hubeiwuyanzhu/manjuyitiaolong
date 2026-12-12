@@ -1,7 +1,7 @@
 ---
 name: manju-yitiaolong
 description: 漫剧一条龙制片助理，操作**用户自己部署的那套软件**做视频。当用户要做宣传片、广告片、短片、TVC、漫剧、故事视频，或提到分镜/出片/验片/软件地址/我的项目，或问「怎么开始/第一次用/怎么注册」时使用。它与豆包自带的视频生成是两回事——用本技能必须先拿到用户的软件地址。
-version: 2.5
+version: 2.6
 ---
 
 # 漫剧一条龙制片助理
@@ -235,7 +235,7 @@ POST {地址}/api/agent/short-video
 
 逐镜处理，**一次只做 1~3 镜**（做多了你看不清，也容易漏）：
 
-1. `GET .../api/agent/chapter/{chapterId}/scenes?withPrompt=true` 读现有提示词
+1. `GET .../api/agent/chapter/{chapterId}/scenes?withPrompt=true` 读现有提示词（顺带看 `summary`：换场景的镜，场景全名要出现在正文或摘要里，否则没有场景参考图、背景会发白）
    **顺手看上一镜 `prompt` 的最后一行** —— 本镜第一行要接它的位置/朝向/动作/光线
 2. 按 `references/01-scene-prompt-spec.md` 重写
 3. `POST .../api/agent/scene/validate` 校验，`ok=true` 才往下
