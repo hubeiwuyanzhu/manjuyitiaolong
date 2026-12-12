@@ -37,7 +37,7 @@
 | --- | --- | --- |
 | **仙宫云** | RTX 4090 / 4090D | 控制台「申请实例」→ 镜像选「漫剧一条龙」 |
 | **优云** | RTX 4090 / 4090D / 5090 / H20 / RTX 6000D / A100 / A800 | 同上 |
-
+0. [软件使用教程](https://my.feishu.cn/wiki/ChXpweoU0i44eIk2AbFcb34lnOh?from=from_copylink)
 1. 申请实例 → 选镜像 → 开机；
 2. 等 1~3 分钟（首次启动要预热模型）；
 3. 打开实例的 **80 端口**地址，形如 `https://xxxx-80.container.x-gpu.com`。
